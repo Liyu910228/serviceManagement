@@ -1,0 +1,14 @@
+[Unit]
+Description=服务管理后端
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/service-management
+EnvironmentFile=/opt/service-management/.env
+ExecStart=/opt/service-management/.venv/bin/uvicorn backend.app.main:app --host 127.0.0.1 --port 3008
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

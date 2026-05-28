@@ -1,0 +1,15 @@
+.env
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+.pytest_cache/
+.venv/
+.codegraph/
+node_modules/
+dist/
+data/
+generated/
+copied-services/
+service-management-release.zip
+.DS_Store
